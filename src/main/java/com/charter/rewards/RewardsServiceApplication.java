@@ -1,4 +1,4 @@
-package com.example.rewards;
+package com.charter.rewards;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

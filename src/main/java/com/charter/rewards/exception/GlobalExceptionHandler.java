@@ -1,4 +1,4 @@
-package com.example.rewards.exception;
+package com.charter.rewards.exception;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;

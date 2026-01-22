@@ -38,7 +38,24 @@ Easily extendable to DB/JPA in future
 -JUnit 5
 -Mockito
 -Maven
-- 
+
+## Project Structure
+src/main/java
+com.example.rewards
+- controller
+    - RewardsController.java
+- service
+    - RewardsService.java
+    - RewardsServiceImpl.java
+- repository
+    - TransactionRepository.java
+- model
+    - Transaction.java
+    - RewardsResponse.java
+- RewardsServiceApplication.java
+
+
+
 ## Sample Transaction Data
 ```json
 {

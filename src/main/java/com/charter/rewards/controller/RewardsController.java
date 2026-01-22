@@ -1,10 +1,9 @@
-package com.example.rewards.controller;
+package com.charter.rewards.controller;
 
 
 import org.springframework.web.bind.annotation.*;
-import com.example.rewards.model.RewardsResponse;
-import com.example.rewards.model.Transaction;
-import com.example.rewards.service.RewardsService;
+import com.charter.rewards.model.RewardsResponse;
+import com.charter.rewards.service.RewardsService;
 import java.util.List;
 
 /**

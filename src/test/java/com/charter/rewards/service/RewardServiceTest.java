@@ -1,10 +1,9 @@
-package com.example.rewards.service;
+package com.charter.rewards.service;
 
-import com.example.rewards.exception.InvalidTransactionException;
-import com.example.rewards.model.RewardsResponse;
-import com.example.rewards.model.Transaction;
-import com.example.rewards.repository.TransactionsRepository;
-import com.example.rewards.serviceimpl.RewardsServiceImpl;
+import com.charter.rewards.exception.InvalidTransactionException;
+import com.charter.rewards.model.RewardsResponse;
+import com.charter.rewards.model.Transaction;
+import com.charter.rewards.repository.TransactionsRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.mockito.InjectMocks;

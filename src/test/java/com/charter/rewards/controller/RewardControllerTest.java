@@ -1,7 +1,7 @@
-package com.example.rewards.controller;
+package com.charter.rewards.controller;
 
-import com.example.rewards.model.RewardsResponse;
-import com.example.rewards.service.RewardsService;
+import com.charter.rewards.model.RewardsResponse;
+import com.charter.rewards.service.RewardsService;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;
 import org.mockito.Mock;

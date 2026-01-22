@@ -1,8 +1,7 @@
-package com.example.rewards.service;
+package com.charter.rewards.service;
 
 
-import com.example.rewards.model.Transaction;
-import com.example.rewards.model.RewardsResponse;
+import com.charter.rewards.model.RewardsResponse;
 
 import java.util.List;
 
