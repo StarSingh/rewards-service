@@ -9,8 +9,7 @@ import java.util.List;
 public interface RewardsService {
 
 
-    List<RewardsResponse> calculateRewards(List<Transaction> transactions);
-
-    int calculateRewardPts(double amount);
+        List<RewardsResponse> calculateRewardsByCustomer(String customerId);
+        List<RewardsResponse> calculateRewardsForAllCustomers();
 
 }

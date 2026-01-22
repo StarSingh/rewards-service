@@ -7,8 +7,22 @@ Customers earn:
 - 2 points for every dollar spent over $100
 - 1 point for every dollar spent between $50 and $100
 
+## Design Approach
+REST-based Spring Boot application
+Clean layered architecture:
+Controller
+Service
+Repository
+No database used (as per requirement)
+Transactions are loaded from an in-memory repository
+Easily extendable to DB/JPA in future
+
+
 ## API Endpoint
-**POST** http://localhost:8080/api/rewards
+- Get Rewards by Customer ID
+**GET** http://localhost:8080/api/rewards/{customerId}
+-Get Rewards for All Customers
+**GET**  http://localhost:8080/api/rewards/{customerId}
 
 
 ## Features
@@ -18,24 +32,20 @@ Customers earn:
 - Exception handling
 
 ## Tech Stack
-- Java 17
-- Spring Boot
-- JUnit 5
+-Java 17
+-Spring Boot
+-Spring Web
+-JUnit 5
+-Mockito
+-Maven
 - 
-## Sample Request
+## Sample Transaction Data
 ```json
-[
-  {
-    "customerId": "C1",
-    "amount": 120,
-    "transactionDate": "2024-01-10"
-  },
-  {
-    "customerId": "C1",
-    "amount": 90,
-    "transactionDate": "2024-02-15"
-  }
-]
+{
+  "customerId": "C1",
+  "amount": 120,
+  "transactionDate": "2024-01-10"
+}
 
 ## Sample Response
 ```json
@@ -50,3 +60,4 @@ Customers earn:
     "totalPoints": 130
   }
 ]
+

@@ -11,7 +11,7 @@ import java.util.List;
  * REST Controller for rewards calculation.
  */
 @RestController
-@RequestMapping("/api/rewards")
+
 public class RewardsController {
 
     private final RewardsService rewardService;
@@ -21,9 +21,14 @@ public class RewardsController {
     }
 
 
-    @PostMapping
-    public List<RewardsResponse> calculateRewards(
-            @RequestBody List<Transaction> transactions) {
-        return rewardService.calculateRewards(transactions);
+    @GetMapping("/api/rewards/{customerId}")
+    public List<RewardsResponse> getRewardsByCustomer(
+            @PathVariable String customerId) {
+        return rewardService.calculateRewardsByCustomer(customerId);
+    }
+
+    @GetMapping("/api/rewards")
+    public List<RewardsResponse> getRewardsForAllCustomers() {
+        return rewardService.calculateRewardsForAllCustomers();
     }
 }
